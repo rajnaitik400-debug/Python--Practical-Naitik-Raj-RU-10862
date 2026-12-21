@@ -1,0 +1,76 @@
+{
+    "total_records": 12,
+    "mean_score": 71.5,
+    "minimum_score": 38,
+    "maximum_score": 95,
+    "branch_count": {
+        "CSE": 5,
+        "ECE": 4,
+        "ME": 3
+    },
+    "filtered_records_score_at_least_60": [
+        {
+            "ID": 101,
+            "Name": "Asha",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 102,
+            "Name": "Ravi",
+            "Branch": "ECE",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 103,
+            "Name": "Neha",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        },
+        {
+            "ID": 104,
+            "Name": "Aman",
+            "Branch": "ME",
+            "Score": 61,
+            "Status": "Pass"
+        },
+        {
+            "ID": 106,
+            "Name": "Karan",
+            "Branch": "CSE",
+            "Score": 81,
+            "Status": "Pass"
+        },
+        {
+            "ID": 107,
+            "Name": "Isha",
+            "Branch": "ME",
+            "Score": 77,
+            "Status": "Pass"
+        },
+        {
+            "ID": 109,
+            "Name": "Maya",
+            "Branch": "CSE",
+            "Score": 69,
+            "Status": "Pass"
+        },
+        {
+            "ID": 110,
+            "Name": "Arjun",
+            "Branch": "ME",
+            "Score": 92,
+            "Status": "Pass"
+        },
+        {
+            "ID": 111,
+            "Name": "Tara",
+            "Branch": "ECE",
+            "Score": 84,
+            "Status": "Pass"
+        }
+    ]
+}
